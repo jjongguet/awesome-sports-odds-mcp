@@ -56,6 +56,7 @@ One entry per book or book network.
 |---|---|---|---|
 | [Polymarket MCP Server](https://github.com/caiovicentino/polymarket-mcp-server) | Community, open source | Polymarket markets, prices, order books, positions | MCP server for analysing and trading Polymarket prediction markets, with real-time WebSocket monitoring and safety controls. |
 | [kalshi-mcp-server](https://github.com/cejor6/kalshi-mcp-server) | Community, open source | Kalshi markets over REST and WebSocket | Self-hosted MCP server for Kalshi with native RSA-PSS auth, rate limiting and a prepare/confirm order flow, listed in the official MCP Registry. |
+| [Olsig Public Intelligence MCP](https://github.com/jjongguet-org/olsig-mcp) (maintained by us) | Official, hosted + open source | Cross-venue Polymarket and Kalshi verified spreads, $10K+ flows, cross-asset macro impact and Brier calibration | Read-only hosted Streamable HTTP MCP endpoint (`https://olsig.io/mcp`) with 14 tools for live prediction-market probabilities, macro spillover analysis and settled calibration records. |
 
 ## Documentation MCPs for builders
 
